@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi there, I'm Zaheen 👋
 
-<!--
-**zaheenzuberi2/zaheenzuberi2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI Engineer and full stack developer based in Islamabad, Pakistan. I build AI agents, automation systems, and production web apps, from the first API call to the deployed product, as the founder of [Patchbay](https://zaheenzuberi.com).
 
-Here are some ideas to get you started:
+### What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **AI & Automation:** OpenAI, LangChain, RAG, Vapi, n8n, Twilio, WhatsApp API
+- **Full Stack:** Next.js, React, TypeScript, Node.js, PostgreSQL
+- **Other:** Technical SEO, Sanity CMS, Google Cloud
+
+### Some things I've shipped
+
+- **[Voicely](https://tryvoicely.com):** free AI text to speech tool, live for Urdu, Hindi and English across 22 languages
+- **[AD Real Estate](https://adrealestate.pk):** a Next.js and Sanity property platform with a working lead pipeline
+- **PakEngine:** offline first rent a car and fleet management software running in real showrooms
+
+### Find me
+
+- Portfolio: [zaheenzuberi.com](https://zaheenzuberi.com)
+- LinkedIn: [linkedin.com/in/zaheenzuberi](https://linkedin.com/in/zaheenzuberi)
+- Email: info@zaheenzuberi.com
