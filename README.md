@@ -12,6 +12,7 @@ I'm an AI Engineer and full stack developer based in Islamabad, Pakistan. I buil
 
 - **[Voicely](https://tryvoicely.com):** free AI text to speech tool, live for Urdu, Hindi and English across 22 languages
 - **[AD Real Estate](https://adrealestate.pk):** a Next.js and Sanity property platform with a working lead pipeline
+- **[Habro Estate](https://habroestate.com):** real estate website for a DHA Islamabad plot dealer with live plot inventory and a voice assistant in English and Urdu
 - **PakEngine:** offline first rent a car and fleet management software running in real showrooms
 
 ### Find me
